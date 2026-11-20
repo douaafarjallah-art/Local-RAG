@@ -1,0 +1,19 @@
+COMPTE RENDU DE REUNION - COMITE DE PILOTAGE
+Date : 12 octobre 2026
+Lieu : Salle Carthage, siège de Nuvola Tech, Tunis
+Participants : Sarra Ben Amor (cheffe de projet), Karim Trabelsi (directeur technique), Leila Mansour (finance), Omar Jlassi (support client)
+
+1. Lancement de la version 3.2
+La version 3.2 de Nuvola Cloud Drive sera lancée le 15 décembre 2026. Les nouveautés principales sont le mode hors ligne sur mobile et la recherche plein texte dans les documents. La phase de tests bêta commence le 2 novembre avec 200 clients volontaires.
+
+2. Budget
+Leila Mansour a validé un budget total de 120 000 TND pour le projet. Cette enveloppe comprend 70 000 TND pour le développement, 30 000 TND pour l'infrastructure et 20 000 TND pour le marketing. Tout dépassement supérieur à 10 % doit être approuvé par la direction générale.
+
+3. Migration des serveurs
+Karim Trabelsi a annoncé la migration des serveurs vers le nouveau datacenter Tunis-2. La migration aura lieu dans la nuit du 22 au 23 novembre, entre 23h00 et 05h00. Une interruption de service de 3 heures maximum est prévue.
+
+4. Support client
+Omar Jlassi demande le recrutement de deux agents supplémentaires avant le lancement. Décision : un seul agent sera recruté dans l'immédiat, le second recrutement sera réétudié en janvier 2027.
+
+5. Prochaine réunion
+La prochaine réunion du comité de pilotage aura lieu le 9 novembre 2026 à 10h00.
